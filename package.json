@@ -1,0 +1,47 @@
+{
+  "name": "huffman-compression-tool",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "A command-line file compression and decompression tool using Huffman coding algorithm",
+  "main": "index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "huffman": "./index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rimraf dist",
+    "start": "npm run build && node dist/index.js help",
+    "compress": "npm run build && node dist/index.js encode",
+    "decompress": "npm run build && node dist/index.js decode",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "huffman",
+    "compression",
+    "encoding",
+    "cli",
+    "file-compression",
+    "lossless",
+    "algorithm",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Javlonbk/compression-tool.git"
+  },
+  "author": "Javlonbk <jabdurasulov@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Javlonbk/compression-tool/issues"
+  },
+  "homepage": "https://github.com/Javlonbk/compression-tool#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0"
+  }
+}
